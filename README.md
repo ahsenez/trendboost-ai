@@ -19,6 +19,10 @@ AI powered social media growth tool for creators, brands and influencers.
 - CSS
 - JavaScript  
 
+
+Ahsen ezgün
+
+
 ## Preview
 
 ![Preview](screenshot.png)
